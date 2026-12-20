@@ -223,7 +223,7 @@
         <p>In the introduction we briefly cover how to define an example configuration.</p>
         <ol class="arabic">
           <li>We start by loading environment variables and system properties.</li>
-          <li>Then we decode values to specfic types and handle secret values.</li>
+          <li>Then we decode values to specific types and handle secret values.</li>
           <li>We combine values into larger configurations with error accumulation.</li>
           <li>Next, we branch on values to load remaining configuration differently.</li>
           <li>Finally, we take a look at loading and describing the configuration.</li>
@@ -389,7 +389,7 @@
               <td>Environment variable <code>API_PORT</code> or system property <code>api.port</code></td>
               <td><code>Refined[Int, And[GreaterEqual[1024], LessEqual[49151]]]</code></td>
               <td></td>
-              <td></td>
+              <td>No</td>
               <td></td>
             </tr>
             <tr>
@@ -403,7 +403,7 @@
               <td>Environment variable <code>DATABASE_USERNAME</code></td>
               <td><code>Refined[String, Not[Empty]]</code></td>
               <td><code>username</code></td>
-              <td></td>
+              <td>No</td>
               <td></td>
             </tr>
             <tr>
